@@ -1,7 +1,9 @@
-# LNM EduStream
+# Edu-Stream
+
+> Built a responsive MERN stack web app for online course content, enrollment, and management
 
 ## Introduction
-LNM EduStream is a web application designed to provide students from various colleges access to high-quality courses taught by renowned faculty at an affordable cost. The platform allows students to learn at their own pace by subscribing to recorded lectures of different courses, enabling them to gain knowledge that may not be available at their own institutions.
+Edu-Stream is a web application designed to provide students from various colleges access to high-quality courses taught by renowned faculty at an affordable cost. The platform allows students to learn at their own pace by subscribing to recorded lectures of different courses, enabling them to gain knowledge that may not be available at their own institutions.
 
 ## Features
 - **User Types**: The application has two types of users: **Students** and **Admins**.
@@ -37,16 +39,19 @@ To run this application locally, follow these steps:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/gaurav-singh2004/LNM-EduStream.git
-   cd LNM-EduStream
+   git clone https://github.com/swarxp/Edu-Stream.git
+   cd Edu-Stream
+   ```
 
 2. Install the required dependencies
    ```bash
    npm install
+   ```
 
 3. Start the application
    ```bash
    npm start
+   ```
 
 ## Usage
 For Students: Register on the platform and start browsing courses to enhance your learning experience.
